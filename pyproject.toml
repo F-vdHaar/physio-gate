@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "physiogate"
+version = "0.1.0"
+description = "A high-integrity preprocessing gateway for multimodal physiology."
+dependencies = [
+    "mne>=1.6.0",
+    "mne-bids",
+    "neurokit2",
+    "numpy",
+    "pandas",
+    "pyyaml",  # For config files
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "black", "ipykernel"]
+extracellular = ["spikeinterface[full]"]
